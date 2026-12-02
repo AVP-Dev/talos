@@ -3,7 +3,7 @@
 
 class Talos < Formula
   desc "Local CLI orchestrator for AI coding agents with Team and Pair modes"
-  homepage "https://talos.avpdev.com"
+  homepage "https://apps.avpdev.com/"
   version "0.1.2"
   license "Apache-2.0"
 
