@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# TALOS Installer Script — https://talos.avpdev.com
-# Usage: curl -fsSL https://talos.avpdev.com/install.sh | bash
+# TALOS Installer Script — https://apps.avpdev.com/
+# Usage: curl -fsSL https://apps.avpdev.com//install.sh | bash
 
 set -euo pipefail
 
