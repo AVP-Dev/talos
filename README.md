@@ -7,7 +7,7 @@
     <a href="https://github.com/AVP-Dev/talos/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/AVP-Dev/talos/ci.yml?branch=master&amp;style=for-the-badge&amp;label=CI" alt="CI status"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-425a70?style=for-the-badge" alt="Apache 2.0 license"></a>
   </p>
-  <p><a href="#native-workspace">Workspace</a> · <a href="#installation">Installation</a> · <a href="#managed-workflow">Managed workflow</a> · <a href="docs/operator-runbook.md">Operator guide</a> · <a href="https://apps.avpdev.com/">Website</a></p>
+  <p><a href="#native-workspace">Workspace</a> · <a href="#installation">Installation</a> · <a href="#managed-workflow">Managed workflow</a> · <a href="docs/operator-runbook.md">Operator guide</a> · <a href="https://apps.avpdev.com/">AVP-Dev Apps</a></p>
 </div>
 
 > **v0.1.2 — Native workspace preview:** the native workspace described below is included in v0.1.2. It is operator-controlled; authenticated provider execution and SSH acceptance are still pending.
